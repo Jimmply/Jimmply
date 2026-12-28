@@ -20,8 +20,8 @@ Survival analysis + station-attribution SHAP on the full **14 GB · 1.18M-part**
 | Project | What it does |
 |---|---|
 | [weld-quality-classifier](https://github.com/Jimmply/weld-quality-classifier) | 5-class laser weld quality classifier with SHAP + Streamlit process-window dashboard |
-| [weld-signal-classifier](https://github.com/Jimmply/weld-signal-classifier) | Real-time defect detection from 10 kHz photodiode + acoustic emission signals, ~93% accuracy |
-| [cnc-tool-wear-predictor](https://github.com/Jimmply/cnc-tool-wear-predictor) | Tool wear-state classifier + RUL regressor — 96.8% accuracy, ~18-cut MAE |
+| [weld-signal-classifier](https://github.com/Jimmply/weld-signal-classifier) | Defect detection from simulated 10 kHz photodiode + acoustic emission signals, ~93% accuracy |
+| [cnc-tool-wear-predictor](https://github.com/Jimmply/cnc-tool-wear-predictor) | Tool wear-state classifier + RUL regressor, trained on simulated sensor data: 98% accuracy, ~21-cut MAE on held-out tools |
 | [anomaly-detection-dashboard](https://github.com/Jimmply/anomaly-detection-dashboard) | Multi-algorithm industrial sensor anomaly detection (Z-score, IQR, Isolation Forest, DBSCAN) |
 | [as9100-quality-tracker](https://github.com/Jimmply/as9100-quality-tracker) | AS9100 shop-floor dashboard — FPY, OTD, NCR traceability, modeled on real aerospace laser operations |
 | [laser-parameter-optimizer](https://github.com/Jimmply/laser-parameter-optimizer) | XGBoost surrogate + scipy optimization for Nd:YAG weld parameters across 7 aerospace alloys |
@@ -36,7 +36,7 @@ Python · XGBoost · scikit-learn · PyTorch · SHAP · LangChain · ChromaDB ·
 
 ## Education
 
-M.S. Data Science, **UCLA** (in progress, 2027) · Data Science Certificate, UCLA Extension (2026) · M.S. Engineering (Microelectronics), MIEM
+M.S. Data Science, **UCLA** (in progress, expected 2028) · Data Science Certificate, UCLA Extension (2026) · M.S. Engineering (Microelectronics), MIEM
 
 ## Contact
 
